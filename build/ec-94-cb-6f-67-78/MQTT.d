@@ -1,0 +1,22 @@
+C:\Users\BJHome\AppData\Local\Programs\kbide\boards\LotusDevkit\build\ec-94-cb-6f-67-78\MQTT.o: \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\include\MQTT.cpp \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\include\MQTT.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/stdint.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/machine/_default_types.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/sys/features.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/sys/_intsup.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\lib\include/pgmspace.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\lib\include/Client.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\lib\include/Print.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\lib\include/WString.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/stdlib.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/machine/stdlib.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/alloca.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/string.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/sys/string.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\lib\include/Printable.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\lib\include/Stream.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/inttypes.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\lib\include/IPAddress.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\lib\include/WString.h \
+ C:\Users\BJHome\AppData\Local\Programs\kbide\platforms\arduino-esp32\lib\include/Printable.h
