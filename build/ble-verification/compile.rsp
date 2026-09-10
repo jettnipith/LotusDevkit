@@ -1,0 +1,24 @@
+-DESP_PLATFORM -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DHAVE_CONFIG_H
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/include"
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/sdk/include/coap"
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/sdk/include/esp32"
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/sdk/include/esp-face"
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/sdk/include/expat"
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/sdk/include/fatfs"
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/sdk/include/inc"
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/sdk/include/lwip"
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/sdk/include/newlib"
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/sdk/include/nghttp"
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/lib/include"
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/lib/libraries_include"
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/lib/include/apps/sntp"
+-I"C:/Users/jettn/AppData/Local/Programs/kbide/platforms/arduino-esp32/lib/include/libb64"
+-std=gnu++11 -fno-exceptions -Os -g3 -Wpointer-arith -std=gnu++11 -fpermissive -fno-threadsafe-statics -fexceptions -fstack-protector -ffunction-sections -fdata-sections
+-fstrict-volatile-bitfields -mlongcalls -nostdlib -w -Wno-error=unused-function -Wno-error=unused-but-set-variable
+-Wno-error=unused-variable -Wno-error=deprecated-declarations -Wno-unused-parameter -Wno-sign-compare -fno-rtti -MMD
+-DF_CPU=240000000L -DARDUINO=10605 -DARDUINO_ESP32_DEV -DARDUINO_ARCH_ESP32 -DARDUINO_BOARD="ESP32_DEV"
+-DARDUINO_VARIANT="esp32" -DESP32 -DCORE_DEBUG_LEVEL=0
+-I"include"
+-I"include/ble"
+-DBOARD_HAS_PSRAM
+-DESP_PLATFORM

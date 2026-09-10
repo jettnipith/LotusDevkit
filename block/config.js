@@ -20,6 +20,22 @@ module.exports = {
 				'sw1_press',
                 'Knob_status',
                 {
+                    xml: `<block type="ble_notify_begin">
+                        <value name="NAME"><shadow type="basic_string"><field name="VALUE">LotusDevkit</field></shadow></value>
+                    </block>`
+                },
+                {
+                    xml: `<block type="ble_notify_send">
+                        <value name="DATA"><shadow type="basic_string"><field name="VALUE">Hello BLE</field></shadow></value>
+                    </block>`
+                },
+                'ble_notify_connected',
+                {
+                    xml: `<block type="module_integer_to_string">
+                        <value name="VALUE"><shadow type="math_number"><field name="NUM">0</field></shadow></value>
+                    </block>`
+                },
+                {
                     xml :
                     `<block type="module_map_value">
                         <value name="VALUE">

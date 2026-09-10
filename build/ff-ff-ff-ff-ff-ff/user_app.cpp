@@ -1,93 +1,27 @@
 #include "WIT_ESP32HIT.h"
 /*BASE ON IPST WiFI by INEX & NKP_ONE by PrinceBot*/
 
+#include "LotusBLENotify.h"
 
 
+boolean is_sensor_on_black(int analog_input, int splitter_input);
+int analog_input;
+int splitter_input;
+Number counter;
+Boolean fv_logic;
+Number spliter_l;
+Number spliter_r;
+Number knob_val;
+int is_l_on_black;
+int is_r_on_black;
 
-void Analog();
-void track();
-void P();
-Number s0;
-Number AA0;
-Number knob;
-Number s1;
-Number AA1;
-Number button;
-Number s2;
-Number AA2;
-Number s3;
-Number AA3;
-
-void Analog(){
-          while(1) {
-    s0 = analogRead(26);
-    s1 = analogRead(25);
-    s2 = analogRead(14);
-    s3 = analogRead(12);
-    display.clear();
-
-    display.setFont(ArialMT_Plain_16);
-    display.drawString(0,0,String(String("S0 =")));
-
-    display.setFont(ArialMT_Plain_16);
-    display.drawString(0,15,String(String("S 1=")));
-
-    display.setFont(ArialMT_Plain_16);
-    display.drawString(0,30,String(String("S2 =")));
-
-    display.setFont(ArialMT_Plain_16);
-    display.drawString(0,45,String(String("S3 =")));
-
-    display.setFont(ArialMT_Plain_16);
-    display.drawString(50,0,String(s0));
-
-    display.setFont(ArialMT_Plain_16);
-    display.drawString(50,15,String(s1));
-
-    display.setFont(ArialMT_Plain_16);
-    display.drawString(50,30,String(s2));
-
-    display.setFont(ArialMT_Plain_16);
-    display.drawString(50,45,String(s3));
-    display.display();
-    delay(50);
+boolean is_sensor_on_black(int analog_input, int splitter_input){
+          fv_logic = false;
+  if (analog_input > splitter_input) {
+    fv_logic = true;
   }
 
-          return;
-
-}
-void track(){
-          s0 = analogRead(26);
-  s1 = analogRead(25);
-  s2 = analogRead(14);
-  s3 = analogRead(12);
-  if (s1 < AA1) {
-    motor(1,  0);	motor(2,  40);
-    delay(5);
-  } else if (s2 < AA2) {
-    motor(1,  40);	motor(2,  0);
-    delay(5);
-  } else {
-    motor(1,  40);	motor(2,  40);
-    delay(5);
-  }
-
-          return;
-
-}
-void P(){
-          while (true) {
-    track();
-    if (((s0 == AA0) && (s1 == AA1)) || (((s1 == AA1) && (s2 == AA2)) || ((s2 == AA2) && (s3 == AA3)))) {
-      motor(1,  40);	motor(2,  40);
-       tone(BUZZER_PIN, 262, 50); delay(200);
-      ao();
-      delay(100);
-      break;
-    }
-  }
-
-          return;
+          return fv_logic;
 
 }
 
@@ -97,11 +31,21 @@ void setup()
     /* setup code */
 
     /* block setup */
-pinMode(27,INPUT);
-  AA0 = 100;
-  AA1 = 100;
-  AA2 = 100;
-  AA3 = 100;
+pinMode(25,INPUT);
+  pinMode(26,INPUT);
+  spliter_l = 200;
+  spliter_r = 200;
+  counter = 200;
+  
+  LotusBLENotify::begin(String(String("LotusDevkit")));
+  while (!
+  LotusBLENotify::isConnected()) {
+    display.clear();
+
+    display.setFont(ArialMT_Plain_10);
+    display.drawString(0,0,String(String("Waiting for connection")));
+    display.display();
+  }
 }
 
 void loop()
@@ -109,43 +53,45 @@ void loop()
   /**
  * Describe this function...
  */
-/**
- * Describe this function...
- */
-/**
- * Describe this function...
- */
+  counter = counter + 1;
+  LotusBLENotify::notify(String(String("Hello BLE")));
   display.clear();
-  knob = (_Knob()) / (1023 / 10);
-  button = digitalRead(27);
-  display.setFont(ArialMT_Plain_24);
-  display.drawString(0,0,String(knob));
+  knob_val = (_Knob());
+  knob_val = map(knob_val, 0, 1023, 0, 100);
+  display.setFont(ArialMT_Plain_10);
+  display.drawString(0,0,String(String("L:")));
+  display.setFont(ArialMT_Plain_10);
+  display.drawString(50,0,String(analogRead(26)));
+  display.setFont(ArialMT_Plain_10);
+  display.drawString(0,10,String(String("R:")));
+  display.setFont(ArialMT_Plain_10);
+  display.drawString(50,10,String(analogRead(25)));
+  display.setFont(ArialMT_Plain_10);
+  display.drawString(0,20,String(String("Speed:")));
+  display.setFont(ArialMT_Plain_10);
+  display.drawString(50,20,String(knob_val));
+  is_l_on_black = is_sensor_on_black(analogRead(26), spliter_l);
+  is_r_on_black = is_sensor_on_black(analogRead(25), spliter_r);
+  if ((is_l_on_black == 0) && (is_r_on_black == 0)) {
+    display.setFont(ArialMT_Plain_24);
+    display.drawString(0,30,String(String("Go")));
+    motor(1,  knob_val);	motor(2,  knob_val);
+  } else if ((is_l_on_black == 1) && (is_r_on_black == 0)) {
+    display.setFont(ArialMT_Plain_24);
+    display.drawString(0,30,String(String("Left")));
+    motor(1,  (-50));	motor(2,  50);
+    delay(100);
+  } else if ((is_l_on_black == 0) && (is_r_on_black == 1)) {
+    display.setFont(ArialMT_Plain_24);
+    display.drawString(0,30,String(String("Right")));
+    motor(1,  50);	motor(2,  (-50));
+    delay(100);
+  } else {
+    display.setFont(ArialMT_Plain_24);
+    display.drawString(0,30,String(String("Stop")));
+    motor(1,  0);	motor(2,  0);
+  }
   display.display();
-  if ((knob == 0) && (button == 0)) {
-    Analog();
-  }
-  if ((knob == 1) && (button == 0)) {
-    track();
-  }
-  if ((knob == 2) && (button == 0)) {
-    P();
-  }
-  if ((knob == 3) && (button == 0)) {
-  }
-  if ((knob == 4) && (button == 0)) {
-  }
-  if ((knob == 5) && (button == 0)) {
-  }
-  if ((knob == 6) && (button == 0)) {
-  }
-  if ((knob == 7) && (button == 0)) {
-  }
-  if ((knob == 8) && (button == 0)) {
-  }
-  if ((knob == 9) && (button == 0)) {
-  }
-  if ((knob == 10) && (button == 0)) {
-  }
 
   
 }

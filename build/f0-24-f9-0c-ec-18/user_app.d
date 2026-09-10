@@ -192,4 +192,34 @@ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\build\f0-24-f9-0c
  C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include/WIT_Servo.h \
  C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include/WIT_IO.h \
  C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include/Adafruit_TCS34725.h \
- C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include/PCF8574.h
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include/PCF8574.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include/LotusBLENotify.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEDevice.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\inc/esp_gap_ble_api.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\inc/esp_bt_defs.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\inc/esp_gattc_api.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\inc/esp_gatt_defs.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\inc/esp_bt.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEServer.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\inc/esp_gatts_api.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEUUID.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\inc/esp_gatt_defs.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEAdvertising.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/FreeRTOS.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\inc/freertos/ringbuf.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLECharacteristic.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEDescriptor.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEValue.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEService.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLESecurity.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEAddress.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEClient.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLERemoteService.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLERemoteCharacteristic.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLERemoteDescriptor.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEAdvertisedDevice.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEScan.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEUtils.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEServer.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLEUtils.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble/BLE2902.h

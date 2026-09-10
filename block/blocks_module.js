@@ -1,6 +1,19 @@
 module.exports = function(Blockly) {
   "use strict";
 
+  Blockly.Blocks["module_integer_to_string"] = {
+    init: function() {
+      this.appendValueInput("VALUE")
+        .setCheck("Number")
+        .appendField("integer to string");
+      this.setInputsInline(true);
+      this.setOutput(true, "String");
+      this.setColour(230);
+      this.setTooltip("Convert a signed 32-bit integer to decimal text. Fractional digits are discarded toward zero.");
+      this.setHelpUrl("");
+    }
+  };
+
   Blockly.Blocks["module_map_value"] = {
     init: function() {
       this.appendValueInput("VALUE")

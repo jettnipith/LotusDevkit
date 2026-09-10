@@ -1,4 +1,4 @@
 {
-    "cflags": ["-I\"{board}/include\"","-DBOARD_HAS_PSRAM","-DESP_PLATFORM"],
+    "cflags": ["-I\"{board}/include\"","-I\"{board}/include/ble\"","-DBOARD_HAS_PSRAM","-DESP_PLATFORM"],
     "libflags" : []
 }

@@ -1,0 +1,28 @@
+C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\build\ff-ff-ff-ff-ff-ff\BLESecurity.o: \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble\BLESecurity.cpp \
+ C:\Users\jettn\AppData\Local\Programs\kbide\boards\LotusDevkit\include\ble\BLESecurity.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\inc/sdkconfig.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\inc/esp_gap_ble_api.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/stdint.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/machine/_default_types.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/sys/features.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/sys/_intsup.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\esp32/esp_err.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/stdio.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/_ansi.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/newlib.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/sys/config.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/machine/ieeefp.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\esp32/xtensa/config/core-isa.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/sys/cdefs.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/sys/reent.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/_ansi.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/sys/_types.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/machine/_types.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/sys/lock.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/sys/types.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/machine/types.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/sys/sched.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/sys/stdio.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\newlib/assert.h \
+ C:\Users\jettn\AppData\Local\Programs\kbide\platforms\arduino-esp32\sdk\include\inc/esp_bt_defs.h
